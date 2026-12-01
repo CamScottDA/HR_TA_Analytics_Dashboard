@@ -1,12 +1,11 @@
 # HR + Talent Acquisition Analytics Dashboard (Databricks SQL + Tableau)
 
+> Part of [Cameron Scott's BI portfolio](https://github.com/CamScottDA).
+
 A 2-page analytics dashboard built with Databricks SQL and Tableau to evaluate workforce health, attrition patterns, hiring performance, and recruiting funnel quality.
 
 ## Tableau Public (Interactive)
-Tableau Dashboard:
-https://public.tableau.com/app/profile/cameron.scott3127/vizzes
-
-**Note:** Tableau is currently inconsistent with direct dashboard links, so this repo references my Tableau Public vizzes homepage for access.
+[Open the HR Analytics dashboard on Tableau Public](https://public.tableau.com/app/profile/cameron.scott3127/viz/HRAnalyticsDashboardDetailed/WorkforceHealth)
 
 ## Screenshots
 
@@ -73,3 +72,8 @@ https://public.tableau.com/app/profile/cameron.scott3127/vizzes
 ## Data notes
 This project uses a synthetic HR and Talent Acquisition dataset representing a mid-sized company. Raw data is not included in this repository.
 I do not publish client or employer datasets. Additional sample projects using anonymized and synthetic data are in progress.
+
+## More projects
+- [HVAC Operations Analytics](https://github.com/CamScottDA/hvac-operations-powerbi) · Power BI
+- [E-Commerce Analytics](https://github.com/CamScottDA/eCommerce-Databricks-Dashboard) · Databricks SQL, Tableau
+- [Marketing Funnel Analytics](https://github.com/CamScottDA/Marketing_Dashboard) · Power BI
