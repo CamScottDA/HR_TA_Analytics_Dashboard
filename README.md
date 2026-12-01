@@ -77,3 +77,4 @@ I do not publish client or employer datasets. Additional sample projects using a
 - [HVAC Operations Analytics](https://github.com/CamScottDA/hvac-operations-powerbi) · Power BI
 - [E-Commerce Analytics](https://github.com/CamScottDA/eCommerce-Databricks-Dashboard) · Databricks SQL, Tableau
 - [Marketing Funnel Analytics](https://github.com/CamScottDA/Marketing_Dashboard) · Power BI
+- [Operations Command Center](https://github.com/CamScottDA/operations-command-center) · Web app, AI agents, Excel
